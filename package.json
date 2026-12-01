@@ -24,12 +24,12 @@
     "signaling": "node server/signaling.mjs"
   },
   "dependencies": {
-    "lucide-react": "^1.69.0",
-    "next": "^16.1.0",
+    "lucide-react": "^1.82.0",
+    "next": "^16.4.6",
     "qrcode": "^1.5.4",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "ws": "^8.18.3"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
